@@ -15,7 +15,7 @@ export default function HowItWorks() {
     {
       number: "03",
       title: "Begin Sessions",
-      description: "Start regular 1-on-1 virtual mentorship sessions, focusing on holistic development and detailed match film analysis."
+      description: "Start regular 1-on-1 virtual mentorship calls focused on your wrestling, match film review, and school habits."
     }
   ];
 

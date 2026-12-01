@@ -39,7 +39,7 @@ export default function BottomCTA() {
             </a>
             {isBlackFridayActive ? (
               <p className="text-sm text-red-200 font-bold">
-                Black Friday Sale: Use code <span className="font-mono bg-white text-brand-red px-2 py-0.5 rounded font-black">BF50</span> at checkout — ends Sunday at midnight!
+                Black Friday Sale: Use code <span className="font-mono bg-white text-brand-red px-2 py-0.5 rounded font-black">BF50</span> at checkout through Sunday at midnight!
               </p>
             ) : (
               <p className="text-sm text-blue-200 font-medium">

@@ -16,7 +16,7 @@ export default function Problem() {
     {
       icon: <Users className="w-8 h-8 text-brand-red" />,
       title: "Missing the Right Role Models",
-      description: "It's hard to find mentors who have actually walked the path of balancing elite athletics with rigorous academics."
+      description: "It's hard to find mentors who have actually balanced high-level wrestling with tough classes."
     }
   ];
 

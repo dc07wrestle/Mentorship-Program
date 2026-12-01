@@ -24,80 +24,80 @@ const EXACT_OFFERINGS = [
     icon: UserCheck,
     title: '1-on-1 Personal D1 Mentor',
     description:
-      'Work directly with a current University of Pennsylvania wrestler—Davis Motyka or Deven Casey—who tailors every 30-minute video call to your individual goals, age, and competition calendar.',
+      'Work directly with Davis Motyka or Deven Casey on weekly 30-minute video calls built around your goals, age, and competition schedule.',
   },
   {
     number: '02',
     icon: Video,
     title: 'Match Film Breakdown',
     description:
-      'Send in your tournament or dual-meet footage beforehand for frame-by-frame review of hand-fighting, shot setups, scoring finishes, and scrambling adjustments.',
+      'Send in your match video before a call so we can watch it together and break down hand-fighting, setups, finishes, and scrambles.',
   },
   {
     number: '03',
     icon: Dumbbell,
     title: 'Targeted Technique & Drilling Plan',
     description:
-      'Refine high-percentage attacks, escapes, and top control built around your style, paired with clear drill priorities you can execute immediately in your practice room.',
+      'Clean up your go-to attacks, escapes, and top rides with simple drill priorities you can take straight back to practice.',
   },
   {
     number: '04',
     icon: Brain,
     title: 'Match Mindset & Mental Toughness',
     description:
-      'Develop calm pre-match routines, composure in tight third-period bouts, and resilience after tough losses—modeled directly after Division I preparation.',
+      'Build calm pre-match routines, stay composed in tight third periods, and bounce back quickly after tough losses.',
   },
   {
     number: '05',
     icon: Clock,
     title: 'Academic Habits & Time Management',
     description:
-      'Build weekly schedules that balance daily practices, weekend travel tournaments, heavy coursework, and strong GPAs using systems proven by 3.7+ GPA Penn Economics majors.',
+      'Use practical weekly schedules that fit daily practices, weekend travel tournaments, and homework without falling behind in class.',
   },
   {
     number: '06',
     icon: Compass,
     title: 'Goal Setting & College Pathway Q&A',
     description:
-      'Set measurable season milestones and get honest answers on weight management, tournament selection, high school academics, and what top college programs look for.',
+      'Set clear season goals and ask anything about weight management, picking tournaments, high school grades, and college recruiting.',
   },
 ];
 
 const AGE_STAGES = [
   {
     id: 'youth',
-    label: 'Youth (Grades K–5)',
-    focus: 'Confidence, Core Fundamentals & Love for Competition',
+    label: 'Youth (Grades K-5)',
+    focus: 'Confidence, Basics & Having Fun Competing',
     summary:
-      'Keep wrestling fun while building strong foundational stance, motion, simple setups, and healthy tournament habits before pressure builds.',
+      'Keep wrestling fun while learning solid stance, motion, simple setups, and good habits before pressure builds up.',
     bullets: [
-      'Positive pre-match perspective and handling early wins or losses',
+      'Healthy mindset before matches and after wins or losses',
       'Core stance, level-change, and basic scoring habits',
-      'Balanced homework routines alongside evening practices',
+      'Easy homework routines around evening practices',
     ],
   },
   {
     id: 'middle',
-    label: 'Middle School (Grades 6–8)',
-    focus: 'Film Habits, System Building & School Discipline',
+    label: 'Middle School (Grades 6-8)',
+    focus: 'Film Habits, Building a Style & School Routine',
     summary:
-      'Bridge the jump from youth brackets to tougher regional/national competition while building independent study habits before high school.',
+      'Get ready for tougher tournaments while building independent study habits before freshman year hits.',
     bullets: [
-      'Introductory match film study to spot repeatable mistakes',
+      'Early match film study to spot and fix repeat mistakes',
       'Connecting go-to attacks from neutral, top, and bottom',
-      'Time-blocking around travel tournaments and harder classes',
+      'Planning homework around weekend travel tournaments',
     ],
   },
   {
     id: 'highschool',
-    label: 'High School (Grades 9–12)',
-    focus: 'Varsity Execution, Peak Mindset & College Pathway',
+    label: 'High School (Grades 9-12)',
+    focus: 'Varsity Execution, Big-Match Mindset & College Prep',
     summary:
-      'Dial in state and national tournament strategy, close-match mental toughness, academic rigor, and realistic preparation for collegiate opportunities.',
+      'Dial in state and national tournament strategy, close-match poise, strong grades, and honest planning for college wrestling.',
     bullets: [
-      'Detailed match breakdown against high-level bracket opponents',
-      'Mental composure for state qualifiers, Fargo, and national events',
-      'Unfiltered Q&A on grades, recruiting timelines, and D1 standards',
+      'Detailed film breakdown against tough bracket opponents',
+      'Staying composed at state, Fargo, and national events',
+      'Honest Q&A on grades, recruiting timelines, and D1 life',
     ],
   },
 ];
@@ -167,7 +167,7 @@ export default function ComprehensiveGrowthPage() {
               transition={{ duration: 0.5, delay: 0.05 }}
               className="text-4xl md:text-5xl lg:text-6xl font-extrabold font-heading tracking-tight mb-6 leading-tight [text-wrap:balance]"
             >
-              Comprehensive Growth —{' '}
+              Comprehensive Growth:{' '}
               <span className="text-red-400">On the Mat and in School</span>
             </motion.h1>
 
@@ -177,7 +177,7 @@ export default function ComprehensiveGrowthPage() {
               transition={{ duration: 0.5, delay: 0.1 }}
               className="text-lg md:text-xl text-blue-100 max-w-2xl mx-auto leading-relaxed mb-10"
             >
-              Our mentorship connects K–12 wrestlers with current University of Pennsylvania student-athletes to build sharp wrestling habits, resilient mindset, and strong classroom discipline.
+              We pair K-12 wrestlers with current Penn student-athletes to build sharp wrestling habits, steady confidence, and strong routines in the classroom.
             </motion.p>
 
             <motion.div
@@ -209,10 +209,10 @@ export default function ComprehensiveGrowthPage() {
         <div className="container mx-auto px-6">
           <div className="max-w-3xl mx-auto text-center mb-14">
             <h2 className="text-3xl md:text-5xl font-extrabold text-brand-blue mb-5 tracking-tight">
-              Tailored for ALL AGES (Grades K–12)
+              Tailored for ALL AGES (Grades K-12)
             </h2>
             <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
-              Mindset, film study, and discipline matter at every stage of a wrestler&apos;s journey. Every 1-on-1 call is adapted to meet the exact age, goals, and schedule of each individual student-athlete.
+              Mindset, film study, and good daily habits matter at every age. Every 1-on-1 call is shaped around your wrestler&apos;s grade level, goals, and schedule.
             </p>
           </div>
 
@@ -327,7 +327,7 @@ export default function ComprehensiveGrowthPage() {
               Here&apos;s Exactly What You Get
             </h2>
             <p className="text-lg text-gray-600">
-              Every 30-minute session combines Mat Mentors&apos; athletic film review, mental coaching, and academic accountability into one focused plan.
+              Every 30-minute call puts film review, match mindset, and school habits into one clear plan.
             </p>
           </div>
 
@@ -369,10 +369,10 @@ export default function ComprehensiveGrowthPage() {
         <div className="container mx-auto px-6">
           <div className="max-w-3xl mx-auto text-center mb-14">
             <h2 className="text-3xl md:text-4xl font-bold text-brand-blue mb-4">
-              Two Pillars of the Complete Student-Athlete
+              Two Sides of Being a Complete Student-Athlete
             </h2>
             <p className="text-lg text-gray-600">
-              Success on the mat reinforces confidence in the classroom—and academic organization frees wrestlers to compete relaxed and prepared.
+              Doing well on the mat builds confidence in school, and staying organized in class lets wrestlers step on the mat focused and relaxed.
             </p>
           </div>
 

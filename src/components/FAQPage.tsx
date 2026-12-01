@@ -14,55 +14,55 @@ const FAQ_ITEMS: FAQEntry[] = [
     category: 'Program',
     question: 'Who is this program for?',
     answer:
-      'Mat Mentors is built for K–12 student-athletes who want to elevate their wrestling performance while developing disciplined academic and daily habits. Whether your wrestler is newer to competition, aiming for a state podium, or preparing for college opportunities, our mentors tailor every session to their age and goals.',
+      'Mat Mentors is built for K-12 wrestlers who want to get better on the mat while keeping strong habits in school. Whether your wrestler is newer to tournaments, chasing a state podium, or aiming to wrestle in college, we tailor every call to their age and goals.',
   },
   {
     category: 'Program',
     question: 'How are mentors vetted for safety?',
     answer:
-      'Safety is our top priority. Both mentors—Davis Motyka and Deven Casey—are current University of Pennsylvania student-athletes in good standing, SafeSport certified, and background-checked. Parents are always welcome to join or sit in on sessions.',
+      'Safety comes first. Both of us (Davis Motyka and Deven Casey) are current University of Pennsylvania student-athletes in good standing, SafeSport certified, and background-checked. Parents are always welcome to join or sit in on sessions.',
   },
   {
     category: 'Sessions & Film',
     question: 'Are the sessions virtual or in-person?',
     answer:
-      'All mentorship sessions are 1-on-1 and conducted 100% virtually. This lets us work with student-athletes anywhere in the country and review match film together step-by-step via screen share.',
+      'All mentorship sessions are 1-on-1 and conducted 100% virtually. That lets us work with student-athletes anywhere in the country and watch match film together via screen share.',
   },
   {
     category: 'Sessions & Film',
     question: 'What does a typical 30-minute session look like?',
     answer:
-      'Each 30-minute session is tailored to the athlete’s needs that week—typically combining match film breakdown, targeted technique and mindset coaching, and practical academic coaching around study habits, goal setting, and time management.',
+      'Every 30-minute call adapts to what your wrestler needs that week. Usually we split time between watching match film, talking through technique and match mindset, and working on study habits, goal setting, and weekly scheduling.',
   },
   {
     category: 'Sessions & Film',
     question: 'Can we send match film ahead of time?',
     answer:
-      'Yes. Sending your match footage prior to your session is strongly encouraged so your mentor can review positioning, setups, and key moments in advance and maximize your live 30 minutes together.',
+      'Yes. Sending match video before a call is encouraged so your mentor can watch positions, setups, and key moments beforehand and make the most of your 30 minutes.',
   },
   {
     category: 'Sessions & Film',
     question: 'What is the recommended time commitment?',
     answer:
-      'We recommend one 30-minute session per week to build momentum and consistent accountability across the season, though scheduling is completely flexible around tournaments, exams, and family travel.',
+      'We recommend one 30-minute call per week to keep momentum and stay on track throughout the season, though scheduling is flexible around tournaments, exams, and family travel.',
   },
   {
     category: 'Booking & Policies',
     question: 'How does scheduling work for 3, 5, 10, or 15-call bundles?',
     answer:
-      'After checkout, you immediately unlock scheduling for your first 30-minute session and can choose your preferred mentor (First Available, Davis Motyka, or Deven Casey). During your first call, we coordinate your recurring schedule for the rest of your bundle.',
+      'Right after checkout, you can book your first 30-minute call and pick your preferred mentor (First Available, Davis Motyka, or Deven Casey). On your first call, we set up your weekly schedule for the rest of your bundle.',
   },
   {
     category: 'Booking & Policies',
     question: 'Can we request a specific mentor?',
     answer:
-      'Yes. Right after checkout on the booking confirmation page, you can select Davis Motyka, Deven Casey, or First Available. You can also email matmentorspenn@gmail.com anytime with specific mentor requests.',
+      'Yes. Right after checkout on the confirmation page, you can select Davis Motyka, Deven Casey, or First Available. You can also email matmentorspenn@gmail.com anytime if you have a specific request.',
   },
   {
     category: 'Booking & Policies',
     question: 'What is your refund and rescheduling policy?',
     answer:
-      'Refunds are available within 24 hours of purchasing a session bundle; after 24 hours, all sales are final. Individual scheduled calls must be canceled or rescheduled at least 24 hours in advance.',
+      'Refunds are available within 24 hours of purchasing a session bundle. After 24 hours, all sales are final. Scheduled calls must be canceled or rescheduled at least 24 hours ahead of time.',
   },
 ];
 

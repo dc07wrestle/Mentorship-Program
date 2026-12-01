@@ -153,7 +153,7 @@ export default function Pricing() {
         >
           <h3 className="text-xl font-bold text-brand-blue mb-4 text-center">Mentor Availability</h3>
           <p className="text-center text-sm text-gray-600 mb-8 max-w-lg mx-auto">
-            Check our hours below. Our mentorship is specifically designed for <span className="font-bold text-brand-blue">K-12 wrestlers</span>. For all session packs, you only need to book your <span className="font-bold text-brand-red">first session</span> initially—we'll coordinate your recurring weekly schedule during our first call.
+            Check our hours below. Our mentorship is built specifically for <span className="font-bold text-brand-blue">K-12 wrestlers</span>. For all session packs, you only need to book your <span className="font-bold text-brand-red">first session</span> initially, and we'll set up your weekly schedule together on our first call.
           </p>
           <div className="mb-8 p-4 bg-brand-blue/5 rounded-xl border border-brand-blue/10 text-center space-y-3">
             <p className="text-sm text-brand-blue font-medium italic">

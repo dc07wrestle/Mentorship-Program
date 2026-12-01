@@ -24,7 +24,7 @@ const DIFFERENTIATORS = [
     icon: Award,
     title: 'Active Division I Competition',
     description:
-      'Both mentors actively compete at the NCAA Division I level—they are inside the room every day, living the grind, weight management, and big-match mindset they teach.',
+      'Both of us compete in college right now. We are in the room every day living the training, weight management, and match pressure we talk through with your athlete.',
     featured: true,
   },
   {
@@ -32,7 +32,7 @@ const DIFFERENTIATORS = [
     icon: TrendingUp,
     title: 'Proven Daily Balance',
     description:
-      'We do not preach theory. Your student-athlete learns systems directly from older peers who have already balanced state titles, national brackets, and top college admissions.',
+      'We do not preach theory. Your wrestler learns directly from older teammates who have already balanced state titles, national brackets, and college admissions.',
     featured: false,
   },
 ];
@@ -44,15 +44,15 @@ const COMPARISON_ROWS = [
   },
   {
     traditional: 'Technique drills forgotten a week after the clinic ends',
-    matMentors: 'Ongoing weekly accountability and clear practice-room goals',
+    matMentors: 'Regular weekly check-ins and clear goals to take back to practice',
   },
   {
     traditional: 'Zero attention to school grades, study systems, or travel balance',
-    matMentors: 'Equal focus on classroom habits, time-blocking, and GPA discipline',
+    matMentors: 'Equal focus on study habits, time management, and keeping strong grades',
   },
   {
     traditional: 'Limited chance to break down your own match video step-by-step',
-    matMentors: 'Pre-submitted match film study reviewed together frame by frame',
+    matMentors: 'Send in your own match film to watch and break down together',
   },
 ];
 
@@ -90,7 +90,7 @@ export default function WhyUsPage() {
               transition={{ duration: 0.5, delay: 0.1 }}
               className="text-lg md:text-xl text-blue-100 max-w-2xl mx-auto leading-relaxed mb-10"
             >
-              This is not just technique coaching—it is peer-level life and athletic mentorship from University of Pennsylvania student-athletes actively succeeding on the mat and in the classroom.
+              This is more than just coaching moves. It is real mentorship from current Penn wrestlers who know how to balance tough seasons and strong grades.
             </motion.p>
 
             <motion.div
@@ -170,7 +170,7 @@ export default function WhyUsPage() {
               Beyond Weekend Clinics
             </h2>
             <p className="text-lg text-gray-600">
-              Practices and camps teach moves—consistent 1-on-1 mentorship helps young athletes put everything together between tournaments and in school.
+              Practices and camps teach moves, while weekly 1-on-1 calls help younger wrestlers put everything together between tournaments and in school.
             </p>
           </div>
 
