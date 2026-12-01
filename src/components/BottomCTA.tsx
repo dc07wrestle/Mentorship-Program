@@ -2,7 +2,7 @@ import { motion } from 'motion/react';
 import { ArrowRight } from 'lucide-react';
 
 export default function BottomCTA() {
-  const isBlackFridayActive = Date.now() <= new Date('2026-11-29T23:59:59-05:00').getTime();
+  const isWinterSaleActive = Date.now() <= new Date('2027-03-31T23:59:59-04:00').getTime();
 
   return (
     <section className="py-24 bg-brand-blue text-white overflow-hidden relative">
@@ -37,9 +37,9 @@ export default function BottomCTA() {
               Book Your Session Now
               <ArrowRight className="w-6 h-6" />
             </a>
-            {isBlackFridayActive ? (
+            {isWinterSaleActive ? (
               <p className="text-sm text-red-200 font-bold">
-                Black Friday Sale: Use code <span className="font-mono bg-white text-brand-red px-2 py-0.5 rounded font-black">BF50</span> at checkout through Sunday at midnight!
+                Winter Sale: 45% off with code <span className="font-mono bg-white text-brand-red px-2 py-0.5 rounded font-black">WINTERSALE</span> at checkout until the end of the winter season.
               </p>
             ) : (
               <p className="text-sm text-blue-200 font-medium">

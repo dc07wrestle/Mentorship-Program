@@ -6,7 +6,7 @@ import AvailabilityModal from './AvailabilityModal';
 export default function Hero() {
   const [isAvailabilityOpen, setIsAvailabilityOpen] = useState(false);
 
-  const isBlackFridayActive = Date.now() <= new Date('2026-11-29T23:59:59-05:00').getTime();
+  const isWinterSaleActive = Date.now() <= new Date('2027-03-31T23:59:59-04:00').getTime();
 
   return (
     <>
@@ -28,17 +28,17 @@ export default function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
             >
-              {isBlackFridayActive && (
+              {isWinterSaleActive && (
                 <div className="mb-5">
                   <a
                     href="#book-now"
                     className="inline-flex flex-wrap items-center justify-center gap-2 py-1.5 px-4 rounded-full bg-brand-red text-white text-xs sm:text-sm font-extrabold tracking-wide uppercase shadow-lg shadow-red-950/40 border border-red-400/50 hover:bg-red-700 transition-colors"
                   >
-                    <span>Black Friday Sale: 50% Off All Bundles</span>
+                    <span>Winter Sale: 45% Off All Bundles</span>
                     <span className="bg-white text-brand-red font-mono px-2 py-0.5 rounded font-black text-xs">
-                      CODE: BF50
+                      CODE: WINTERSALE
                     </span>
-                    <span className="text-red-100 font-semibold text-xs normal-case">• Ends Sunday Midnight</span>
+                    <span className="text-red-100 font-semibold text-xs normal-case">· Until End of Winter Season</span>
                   </a>
                 </div>
               )}

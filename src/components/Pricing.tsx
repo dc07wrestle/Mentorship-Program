@@ -7,11 +7,11 @@ export default function Pricing() {
   const [isAvailabilityOpen, setIsAvailabilityOpen] = useState(false);
   const [copiedCode, setCopiedCode] = useState(false);
 
-  const blackFridayEndMs = new Date('2026-11-29T23:59:59-05:00').getTime();
-  const isBlackFridayActive = Date.now() <= blackFridayEndMs;
+  const winterSaleEndMs = new Date('2027-03-31T23:59:59-04:00').getTime();
+  const isWinterSaleActive = Date.now() <= winterSaleEndMs;
 
   const handleCopyCode = () => {
-    navigator.clipboard?.writeText('BF50').catch(() => {});
+    navigator.clipboard?.writeText('WINTERSALE').catch(() => {});
     setCopiedCode(true);
     setTimeout(() => setCopiedCode(false), 2000);
   };
@@ -21,9 +21,9 @@ export default function Pricing() {
       id: "3pack",
       title: "3-Call Package",
       subtitle: "Get to Know Mat Mentors",
-      totalPrice: isBlackFridayActive ? "89.50" : "179",
-      originalPrice: isBlackFridayActive ? "179" : null,
-      perCallPrice: isBlackFridayActive ? "29.83" : "59.67",
+      totalPrice: isWinterSaleActive ? "98.45" : "179",
+      originalPrice: isWinterSaleActive ? "179" : null,
+      perCallPrice: isWinterSaleActive ? "32.82" : "59.67",
       description:
         "A great starting point for wrestlers who want to experience our mentorship and see what we can offer.",
       buttonText: "Book 3 Calls",
@@ -34,9 +34,9 @@ export default function Pricing() {
       id: "5pack",
       title: "5-Call Package",
       subtitle: "Navigate the Tournament Season",
-      totalPrice: isBlackFridayActive ? "139.50" : "279",
-      originalPrice: isBlackFridayActive ? "279" : null,
-      perCallPrice: isBlackFridayActive ? "27.90" : "55.80",
+      totalPrice: isWinterSaleActive ? "153.45" : "279",
+      originalPrice: isWinterSaleActive ? "279" : null,
+      perCallPrice: isWinterSaleActive ? "30.69" : "55.80",
       description:
         "Designed for wrestlers looking for guidance through a challenging stretch of tournaments.",
       buttonText: "Book 5 Calls",
@@ -47,9 +47,9 @@ export default function Pricing() {
       id: "10pack",
       title: "10-Call Package",
       subtitle: "Build Momentum This Season",
-      totalPrice: isBlackFridayActive ? "249.50" : "499",
-      originalPrice: isBlackFridayActive ? "499" : null,
-      perCallPrice: isBlackFridayActive ? "24.95" : "49.90",
+      totalPrice: isWinterSaleActive ? "274.45" : "499",
+      originalPrice: isWinterSaleActive ? "499" : null,
+      perCallPrice: isWinterSaleActive ? "27.45" : "49.90",
       badge: "Most Popular",
       description:
         "Best suited for wrestlers looking to make meaningful progress throughout the remainder of their season.",
@@ -61,9 +61,9 @@ export default function Pricing() {
       id: "15pack",
       title: "15-Call Package",
       subtitle: "Develop All Year Long",
-      totalPrice: isBlackFridayActive ? "329.50" : "659",
-      originalPrice: isBlackFridayActive ? "659" : null,
-      perCallPrice: isBlackFridayActive ? "21.97" : "43.93",
+      totalPrice: isWinterSaleActive ? "362.45" : "659",
+      originalPrice: isWinterSaleActive ? "659" : null,
+      perCallPrice: isWinterSaleActive ? "24.16" : "43.93",
       description:
         "Our most comprehensive mentorship option for wrestlers committed to developing throughout the season and offseason.",
       buttonText: "Book 15 Calls",
@@ -105,10 +105,10 @@ export default function Pricing() {
             viewport={{ once: true }}
             className="flex flex-col items-center gap-3"
           >
-            {isBlackFridayActive ? (
+            {isWinterSaleActive ? (
               <div className="flex flex-col items-center gap-3">
                 <div className="inline-block bg-brand-red text-white px-5 py-1.5 rounded-full text-sm font-extrabold uppercase tracking-wider shadow-md">
-                  Black Friday Sale • 50% Off All Bundles
+                  Winter Sale · 45% Off All Bundles
                 </div>
                 <div className="bg-red-50 border-2 border-brand-red/30 rounded-2xl px-6 py-3.5 flex flex-col sm:flex-row items-center gap-3 shadow-sm">
                   <div className="flex items-center gap-2 text-sm font-bold text-gray-800">
@@ -119,9 +119,9 @@ export default function Pricing() {
                     type="button"
                     onClick={handleCopyCode}
                     className="inline-flex items-center gap-2 bg-white hover:bg-gray-50 border-2 border-dashed border-brand-red px-4 py-1.5 rounded-xl font-mono font-black text-brand-red text-base tracking-wider cursor-pointer transition-all shadow-xs"
-                    title="Click to copy promo code BF50"
+                    title="Click to copy promo code WINTERSALE"
                   >
-                    <span>BF50</span>
+                    <span>WINTERSALE</span>
                     {copiedCode ? (
                       <span className="text-xs font-sans font-bold text-emerald-600 flex items-center gap-1">
                         <Check className="w-3.5 h-3.5" />
@@ -132,8 +132,8 @@ export default function Pricing() {
                     )}
                   </button>
                 </div>
-                <p className="text-brand-red font-bold text-sm animate-pulse">
-                  Ends Sunday, November 29 at Midnight (11:59 PM ET)
+                <p className="text-brand-red font-bold text-sm">
+                  45% off one invoice · Available until the end of the winter season
                 </p>
               </div>
             ) : (
@@ -254,8 +254,8 @@ export default function Pricing() {
                   </div>
                   <div className="mt-1 flex items-center gap-2 text-xs text-gray-500">
                     <span className="font-semibold text-gray-700">${plan.perCallPrice} / call</span>
-                    {isBlackFridayActive && (
-                      <span className="text-brand-red font-bold">• 50% off</span>
+                    {isWinterSaleActive && (
+                      <span className="text-brand-red font-bold">· 45% off</span>
                     )}
                   </div>
                 </div>
@@ -277,9 +277,9 @@ export default function Pricing() {
                   {plan.buttonText}
                 </button>
                 <p className="text-[11px] text-center text-gray-500">
-                  {isBlackFridayActive ? (
+                  {isWinterSaleActive ? (
                     <>
-                      Use code <span className="font-mono font-bold text-brand-red">BF50</span> at checkout • Instant scheduling
+                      Use code <span className="font-mono font-bold text-brand-red">WINTERSALE</span> at checkout · Instant scheduling
                     </>
                   ) : (
                     'Instant scheduling after checkout'

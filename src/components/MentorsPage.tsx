@@ -121,58 +121,93 @@ export default function MentorsPage() {
           </div>
 
           <div className="container mx-auto px-6 relative z-10">
-            <div className="max-w-4xl">
-              <motion.div
-                initial={{ opacity: 0, y: -8 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.4 }}
-                className="flex items-center gap-3 mb-5"
-              >
-                <span className="w-8 h-0.5 bg-red-400" aria-hidden="true" />
-                <span className="text-red-300 font-bold text-xs sm:text-sm uppercase tracking-[0.22em]">
-                  Our Story
-                </span>
-              </motion.div>
-
-              <motion.h1
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.05 }}
-                className="text-4xl sm:text-5xl lg:text-7xl font-extrabold font-heading tracking-tight uppercase mb-6 leading-[1.02] [text-wrap:balance]"
-              >
-                Built By <span className="text-red-400">Wrestlers.</span>
-              </motion.h1>
-
-              <motion.p
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.1 }}
-                className="text-lg md:text-xl text-blue-100 max-w-2xl leading-relaxed mb-10"
-              >
-                Athlete-run and student-first. We started Mat Mentors to be the older teammates in younger wrestlers&apos; corners, helping K-12 kids get better on the mat, in school, and in life.
-              </motion.p>
-
-              <motion.div
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.15 }}
-                className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4"
-              >
-                <Link
-                  to="/#book-now"
-                  className="px-8 py-4 bg-brand-red hover:bg-red-800 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 shadow-lg shadow-red-950/40"
+            <div className="max-w-6xl mx-auto grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+              <div className="lg:col-span-7">
+                <motion.div
+                  initial={{ opacity: 0, y: -8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.4 }}
+                  className="flex items-center gap-3 mb-5"
                 >
-                  <span>Book 1-on-1 Mentorship</span>
-                  <ArrowRight className="w-5 h-5" />
-                </Link>
-                <button
-                  type="button"
-                  onClick={() => setIsAvailabilityOpen(true)}
-                  className="px-7 py-4 bg-white/10 hover:bg-white/20 text-white rounded-xl font-bold text-lg transition-all border border-white/20 flex items-center justify-center gap-2 cursor-pointer"
+                  <span className="w-8 h-0.5 bg-red-400" aria-hidden="true" />
+                  <span className="text-red-300 font-bold text-xs sm:text-sm uppercase tracking-[0.22em]">
+                    Our Story
+                  </span>
+                </motion.div>
+
+                <motion.h1
+                  initial={{ opacity: 0, y: 16 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.5, delay: 0.05 }}
+                  className="text-4xl sm:text-5xl lg:text-7xl font-extrabold font-heading tracking-tight uppercase mb-6 leading-[1.02] [text-wrap:balance]"
                 >
-                  <Calendar className="w-5 h-5 text-red-400" />
-                  <span>Check Availability</span>
-                </button>
+                  Built By <span className="text-red-400">Wrestlers.</span>
+                </motion.h1>
+
+                <motion.p
+                  initial={{ opacity: 0, y: 16 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.5, delay: 0.1 }}
+                  className="text-lg md:text-xl text-blue-100 max-w-2xl leading-relaxed mb-10"
+                >
+                  Athlete-run and student-first. We started Mat Mentors to be the older teammates in younger wrestlers&apos; corners, helping K-12 kids get better on the mat, in school, and in life.
+                </motion.p>
+
+                <motion.div
+                  initial={{ opacity: 0, y: 16 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.5, delay: 0.15 }}
+                  className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4"
+                >
+                  <Link
+                    to="/#book-now"
+                    className="px-8 py-4 bg-brand-red hover:bg-red-800 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 shadow-lg shadow-red-950/40"
+                  >
+                    <span>Book 1-on-1 Mentorship</span>
+                    <ArrowRight className="w-5 h-5" />
+                  </Link>
+                  <button
+                    type="button"
+                    onClick={() => setIsAvailabilityOpen(true)}
+                    className="px-7 py-4 bg-white/10 hover:bg-white/20 text-white rounded-xl font-bold text-lg transition-all border border-white/20 flex items-center justify-center gap-2 cursor-pointer"
+                  >
+                    <Calendar className="w-5 h-5 text-red-400" />
+                    <span>Check Availability</span>
+                  </button>
+                </motion.div>
+              </div>
+
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.55, delay: 0.15 }}
+                className="lg:col-span-5 grid grid-cols-2 lg:grid-cols-1 gap-4"
+              >
+                <div className="lg:w-[88%] rounded-2xl overflow-hidden border border-white/15 bg-black shadow-2xl aspect-[4/3] relative group">
+                  <img
+                    src="/assets/aistudio/IMG_7504_7a2eab91.jpeg"
+                    alt="Deven Casey side profile matside before competing"
+                    className="w-full h-full object-cover object-top"
+                  />
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent px-4 py-2.5">
+                    <p className="text-xs font-bold uppercase tracking-wider text-white">
+                      Deven Casey
+                    </p>
+                  </div>
+                </div>
+
+                <div className="lg:w-[88%] lg:ml-auto rounded-2xl overflow-hidden border border-white/15 bg-black shadow-2xl aspect-[4/3] relative group">
+                  <img
+                    src="/assets/aistudio/IMG_7505_572ac0ef.jpeg"
+                    alt="Davis Motyka side profile in headgear matside"
+                    className="w-full h-full object-cover object-top"
+                  />
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent px-4 py-2.5">
+                    <p className="text-xs font-bold uppercase tracking-wider text-white">
+                      Davis Motyka
+                    </p>
+                  </div>
+                </div>
               </motion.div>
             </div>
           </div>
